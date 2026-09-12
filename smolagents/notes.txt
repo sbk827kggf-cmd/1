@@ -1,0 +1,3 @@
+Harry has math class on Monday.
+Harry has Chinese class on Tuesday.
+Harry has science class on Wednesday.

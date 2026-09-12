@@ -1,0 +1,4 @@
+smolagents[litellm]==1.26.0
+opencv-python-headless==5.0.0.93
+ddgs==9.16.0
+markdownify==1.2.3
